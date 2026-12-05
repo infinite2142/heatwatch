@@ -5,134 +5,182 @@
   <id>tag:infinite2142.github.io,2026:heatwatch</id>
   <link rel="self" type="application/atom+xml" href="https://infinite2142.github.io/heatwatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/"/>
-  <updated>2026-12-02T06:00:00Z</updated>
+  <updated>2026-12-05T06:00:00Z</updated>
   <author><name>HeatWatch</name></author>
   <entry>
-    <title>Western Australia's Kimberley was under an extreme heatwave warning from 28 November to 1 December</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-90b3cc4d26"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-90b3cc4d26</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Australia's heatwave put 89 weather stations at or above 40 °C on 4 December, after Marble Bar reached 47.0 °C on 2 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-4ad5f16e47"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-4ad5f16e47</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">The Bureau of Meteorology upgraded the Kimberley to extreme on 28 November, with severe warnings for the Pilbara, Gascoyne and North Interior. Fitzroy Crossing reached 44.8 °C on 24 November. — Sources: Bureau of Meteorology, Heatwave Warning for Western Australia IDW21013, issued 13:15 WST 28 November 2026 · Bureau of Meteorology, daily weather observations, Western Australia, 21 to 27 November 2026</summary>
+    <summary type="text">Stations at 40 °C or more rose from 22 on 30 November to 89 on 4 December. — Sources: Bureau of Meteorology daily weather observations, all stations, 28 November to 4 December 2026</summary>
   </entry>
   <entry>
-    <title>Australia's weekly El Niño ocean index rose to +2.67 °C after two weekly falls</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-2e6671e577"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-2e6671e577</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Sydney reached 40.3 °C at Observatory Hill and 41.7 °C at the airport on 4 December, short of the December record</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-48918c658b"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-48918c658b</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">The relative Niño3.4 index was +2.67 °C for 16 to 22 November, up from +2.64 °C. The Bureau of Meteorology now expects the El Niño peak in December or January. — Sources: Bureau of Meteorology, weekly relative Niño3.4 and Indian Ocean Dipole data files, read 28 November 2026 · Bureau of Meteorology, climate driver update, 24 November 2026</summary>
+    <summary type="text">Richmond also reached 41.7 °C and Penrith 41.0 °C. — Sources: Bureau of Meteorology daily weather observations for Sydney stations, 1 to 4 December 2026 · ABC News, 4 December 2026 · Yahoo News Australia, 4 December 2026, citing Weatherzone and Ausgrid</summary>
   </entry>
   <entry>
-    <title>Birdsville, Queensland, reached 46.8 °C and Jervois, Northern Territory, 45.1 °C on 22 November</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-313b86aff5"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-313b86aff5</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Australia's heatwave warnings run to 8 December, extreme for the Tiwi Islands and severe in four states</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-b99f6ecc10"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-b99f6ecc10</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">These were the highest readings in Australia for the week. — Sources: Bureau of Meteorology, daily weather observations and station climate statistics, 21 to 27 November 2026</summary>
+    <summary type="text">Severe warnings cover eastern and northern New South Wales, western and northern Queensland, South Australia's pastoral districts and eleven Western Australian districts from the Kimberley to the Great Southern. — Sources: Bureau of Meteorology heatwave warnings for New South Wales, Queensland, South Australia, Western Australia and the Northern Territory, issued 5 December 2026</summary>
   </entry>
   <entry>
-    <title>Brazil's electricity demand set records on three consecutive days, peaking at 108.17 gigawatts on 25 November</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-050e1e57eb"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-050e1e57eb</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>November 2026 averaged about 2.05 °C above pre-industrial in preliminary Copernicus data, the first month above 2 °C</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-9a9c133da4"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-9a9c133da4</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">Preliminary grid-operator data show 106.61 GW on 23 November, 108.03 GW on 24 November and 108.17 GW on 25 November, the highest of 2026. The rise is attributed to heat. — Sources: Agência iNFRA, citing preliminary data from Brazil's national grid operator ONS, 26 to 27 November 2026</summary>
+    <summary type="text">The daily global anomaly stayed at or above 2 °C from 19 November to 2 December. The final value for 28 November, about 2.27 °C, is the highest daily reading since 1940. — Sources: Copernicus Climate Change Service, ERA5 daily global temperature series (Climate Pulse), read 5 December 2026 · Down To Earth, citing New Scientist and Climate Brink analysis, 1 December 2026</summary>
   </entry>
   <entry>
-    <title>Sydney's severe heatwave peaked at 36.5 °C in Penrith on 22 November and set no records</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-1b7fec00b1"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-1b7fec00b1</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Hong Kong reached 28.9 °C on 3 December, the highest December temperature in its records</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-405c2852e4"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-405c2852e4</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">Richmond reached 36.4 °C, Bankstown 35.2 °C and Parramatta 35.0 °C, while Observatory Hill stayed at 28.1 °C. The warmest night was 23 November, and the warning has ended. — Sources: Bureau of Meteorology, daily weather observations for Sydney stations, 21 to 23 November 2026</summary>
+    <summary type="text">The Hong Kong Observatory beat its 28.7 °C mark from 1 December 1953, and Yuen Long Park reached 32.1 °C. The same day set December records at Kitadaito and Kyuto in Okinawa, Japan. — Sources: Hong Kong Free Press, citing the Hong Kong Observatory, 3 December 2026 · Japan Meteorological Agency daily records, 3 and 4 December 2026</summary>
   </entry>
   <entry>
-    <title>Weipa, Queensland, keeps its all-time high of 40.4 °C as the Cape York heatwave warning ends</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-12e87c9492"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-12e87c9492</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>South Korea's Jeju reached 25.4 °C on 2 December, a December record for the second day running</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-b29af01269"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-b29af01269</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">The Bureau of Meteorology cancelled the Peninsula heatwave warning on 27 November. Weipa's maxima from 21 to 27 November ranged from 36.6 to 38.5 °C, and the 40.4 °C record of 19 November stands. — Sources: Bureau of Meteorology, Weipa Aero daily weather observations, November 2026 · Bureau of Meteorology, Queensland heatwave warning cancellation, 13:31 EST 27 November 2026</summary>
+    <summary type="text">Seongsan on Jeju broke its own 24.4 °C record of 1 December, and records fell at 11 weather offices on 2 December, including Seogwipo at 23.3 °C. Sub-zero mornings followed from 4 December. — Sources: Korea Meteorological Administration, via News1, 2 December 2026</summary>
   </entry>
   <entry>
-    <title>San Juan, Puerto Rico, United States, broke daily heat records on 25 and 26 November</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-4c7c7d3a55"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-4c7c7d3a55</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>China's weather service forecast record-challenging highs in southern and eastern China for 5 and 6 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-e735f608ba"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-e735f608ba</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">The airport reached 92 °F (33 °C) on 25 November, beating 90 °F from 1981, and 91 °F (33 °C) on 26 November, beating 89 °F from 2024. These follow five record days from 10 to 14 November. — Sources: NOAA Applied Climate Information System, San Juan airport station, 24 to 26 November 2026</summary>
+    <summary type="text">Shanghai, Hangzhou, Wuhan, Changsha, Fuzhou and Guangzhou were named, after 118 stations broke late-November records on 30 November. A drop of 10 to 12 °C is forecast after 6 December. — Sources: China Meteorological Administration forecast of 1 December 2026, reported by Beijing Daily and The Paper</summary>
   </entry>
   <entry>
-    <title>Peru's weather service issued red-level warnings for high temperatures on the coast and highlands through 2 December</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-3d4fdd232c"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-3d4fdd232c</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Australia's weekly El Niño ocean index rose for a second week to +2.73 °C</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-73d1639718"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-73d1639718</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">Senamhi warnings 488 and 489, issued 27 November, cover higher daytime and night-time temperatures from 29 November to 2 December, after red warnings for 19 to 28 November. — Sources: Senamhi, avisos meteorológicos 476, 480, 484, 485, 488 and 489, November 2026</summary>
+    <summary type="text">The relative Niño3.4 index was +2.73 °C for 23 to 29 November, after +2.64 and +2.67 °C. The Indian Ocean Dipole fell to +0.32 °C, near neutral. — Sources: Bureau of Meteorology, weekly relative Niño3.4 and Indian Ocean Dipole data files, read 5 December 2026</summary>
   </entry>
   <entry>
-    <title>England has hosepipe bans at 10 water companies, with reservoirs at 60.2 percent</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-205b9f1ea5"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-205b9f1ea5</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Argentina's late-November heat peaked at 39.5 °C in Rivadavia before a front cooled the country on 1 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-fbb5353ceb"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-fbb5353ceb</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
-    <summary type="text">November rainfall is 61 percent of average. Severe drought continues in parts of Devon, Cornwall and Wessex and in parts of Kent, South London and the South Downs, with three drought orders pending. — Sources: Environment Agency, Dry weather and drought in England, 20 to 26 November 2026, published 27 November 2026</summary>
+    <summary type="text">Bahía Blanca reached 38.2 °C and Rivadavia 39.5 °C on 29 November, and Santiago del Estero 39.2 °C on 30 November. — Sources: Servicio Meteorológico Nacional, daily temperature records, 27 November to 2 December 2026</summary>
   </entry>
   <entry>
-    <title>Brazil's satellites counted 10,989 fire foci from 21 to 27 November, up 76 percent on the week before</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-fb2b3d8882"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-fb2b3d8882</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Peru's weather service extended red-level high-temperature warnings for the coast and highlands to 10 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-59dbca3522"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-59dbca3522</id>
+    <updated>2026-12-05T06:00:00Z</updated>
+    <category term="climate" label="Heat &amp; climate"/>
+    <summary type="text">Senamhi warnings 494 and 495 run to 6 December, and warnings 503 and 504, issued 4 December, cover higher daytime and night-time temperatures from 7 to 10 December. — Sources: Senamhi, avisos meteorológicos 494, 495, 503 and 504, December 2026</summary>
+  </entry>
+  <entry>
+    <title>England's south-west eased from severe drought to drought on 3 December, with hosepipe bans still at nine water companies</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-dfea95deb7"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-dfea95deb7</id>
+    <updated>2026-12-05T06:00:00Z</updated>
+    <category term="climate" label="Heat &amp; climate"/>
+    <summary type="text">Devon, Cornwall and Somerset moved down a level after November rain reached 92% of average. — Sources: Environment Agency, Dry weather and drought in England, 27 November to 3 December 2026, published 4 December 2026</summary>
+  </entry>
+  <entry>
+    <title>Two fires burn in Tasmania, Australia: Flinders Island at 17,420 hectares and a new fire near Triabunna</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-fae1182319"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-fae1182319</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="fire" label="Fire"/>
-    <summary type="text">The Amazon had 6,587 foci, the Cerrado 2,390 and the Caatinga 1,898. Pará and Maranhão led, and the daily count peaked at 2,571 on 24 November. — Sources: INPE daily fire foci, reference satellite, 21 to 27 November 2026</summary>
+    <summary type="text">The Flinders Island fire has burned since 19 November and is at Watch and Act with 122 personnel. — Sources: ABC News, 5 December 2026</summary>
   </entry>
   <entry>
-    <title>A lightning-started fire burned about 15,320 hectares on Flinders Island, Tasmania, Australia</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-4b830da298"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-4b830da298</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Brazil's satellites counted 5,989 fire foci from 28 November to 3 December, down about a third on the week before</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-c91e314fbe"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-c91e314fbe</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="fire" label="Fire"/>
-    <summary type="text">The fire covered more than a tenth of the island and damaged or destroyed at least eight structures. An emergency warning applied from 25 November, and one firefighter was taken to hospital. — Sources: ABC News, 27 November 2026</summary>
+    <summary type="text">The same six days a week earlier had 9,081 foci. The Amazon had 3,634 and Pará led with 2,448, followed by Maranhão with 1,226. — Sources: INPE daily fire foci, reference satellite, 28 November to 3 December 2026</summary>
   </entry>
   <entry>
-    <title>Indonesia's fire hotspots have moved east to Papua, with 399 counted on 28 November</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-a354316216"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-a354316216</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>New South Wales, Australia, had 39 fires burning on 5 December, none above Advice level</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-218e77f074"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-218e77f074</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="fire" label="Fire"/>
-    <summary type="text">Daily counts ranged from 307 to about 818 during the week. Papua Selatan led on 28 November with 235, as burning shifted from Kalimantan to Papua, Sulawesi and Maluku. — Sources: SiPongi hotspot counts as reported by Databoks, 21 to 28 November 2026 · National Environment Agency Singapore, 24-hour PSI, 28 November 2026</summary>
+    <summary type="text">The largest was 54 hectares near Balranald. The Rural Fire Service listed no total fire ban for 5 or 6 December, and fire danger ratings reached High. — Sources: NSW Rural Fire Service, major incidents and fire danger feeds, read 5 December 2026</summary>
   </entry>
   <entry>
-    <title>Singapore's 24-hour air quality index read 37 to 47 across its five regions at 13:00 on 2 December</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-6d5985b79d"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-6d5985b79d</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Singapore's 24-hour air quality index read 29 to 44 on 4 December, in the good range</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-7d3a3044a1"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-7d3a3044a1</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="fire" label="Fire"/>
-    <summary type="text">East Singapore read 47, in the good range, with north 37, south 38, west 39 and central 38. All five regions are in the good range, after west Singapore read 51 on 1 December. — Sources: National Environment Agency Singapore, 24-hour PSI via data.gov.sg, 13:00 SGT 2 December 2026</summary>
+    <summary type="text">The index peaked at 52 on 1 December. Indonesia has published no December hotspot count yet; the last count was 399 on 28 November, led by Papua Selatan. — Sources: National Environment Agency Singapore, 24-hour PSI via data.gov.sg, 1 to 4 December 2026</summary>
+  </entry>
+  <entry>
+    <title>A new study estimates 5,827 heat-related deaths in England and Wales in summer 2026, three in four aged 75 or over</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-3fb3340040"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-3fb3340040</id>
+    <updated>2026-12-05T06:00:00Z</updated>
+    <category term="health" label="Health"/>
+    <summary type="text">The small-area estimate covers May to September and attributes 91% of deaths to five heatwaves. The West Midlands, South East and London had the highest rates, near 133 per million. — Sources: Chen et al., Environmental Epidemiology 10(6) e550, published online 30 November 2026</summary>
   </entry>
   <entry>
     <title>England's health agency estimates 5,258 heat-associated deaths in summer 2026, the highest since its records began</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-14de31e539"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-14de31e539</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-14de31e539</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="health" label="Health"/>
-    <summary type="text">The UK Health Security Agency counts 5,258 deaths from May to September across seven heat episodes, against a previous high of 2,985 in 2022. The 21 to 28 June heatwave accounts for 2,401. — Sources: UK Health Security Agency, Interim heat mortality monitoring report, England: summer 2026, updated 24 November 2026</summary>
+    <summary type="text">The UK Health Security Agency counts 5,258 deaths from May to September across seven heat episodes, against a previous high of 2,985 in 2022. Final figures with age and cause follow in early 2027. — Sources: UK Health Security Agency, Interim heat mortality monitoring report, England: summer 2026, updated 24 November 2026</summary>
   </entry>
   <entry>
-    <title>Queensland, the Northern Territory and Western Australia publish no count of heat illness through this season's heatwaves</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-35d7d8549d"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-35d7d8549d</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>NSW Ambulance issued a heat warning for Sydney, the Illawarra and the South Coast from 2 to 5 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-a96aa0d1fb"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-a96aa0d1fb</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="health" label="Health"/>
-    <summary type="text">Australia's northern states and territory have had severe and extreme heatwave warnings since early October with no public series of heat-related hospital or ambulance presentations. — Sources: Bureau of Meteorology heatwave warnings for Queensland, the Northern Territory and Western Australia, October to November 2026 · ABC News, Cape York heat and housing, 14 November 2026</summary>
+    <summary type="text">Local media reported more than 4,100 emergency calls on 3 December. The service said calls had risen but the share caused by heat was unclear. No heat death has been reported. — Sources: City Hub Sydney, 3 December 2026, reporting the NSW Ambulance Watch and Act warning · Newcastle Herald, 4 December 2026</summary>
   </entry>
   <entry>
-    <title>Singapore makes four heat-stress measures mandatory for outdoor work from 1 December 2026</title>
-    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-3cbe470177"/>
-    <id>tag:infinite2142.github.io,2026-12-02:heatwatch/i-3cbe470177</id>
-    <updated>2026-12-02T06:00:00Z</updated>
+    <title>Queensland, the Northern Territory and Western Australia publish no count of heat illness through a 47 °C week</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-888ddac0e4"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-888ddac0e4</id>
+    <updated>2026-12-05T06:00:00Z</updated>
+    <category term="health" label="Health"/>
+    <summary type="text">Northern Australia has had severe and extreme heatwave warnings since October with no public series of heat-related hospital or ambulance presentations. This is an absence of data, not of harm. — Sources: Bureau of Meteorology heatwave warnings, October to December 2026 · ABC News, Cape York heat and housing, 14 November 2026</summary>
+  </entry>
+  <entry>
+    <title>US death certificates record 688 heat deaths among construction workers in 2021 to 2024, against 73 in the federal fatality count</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-cbc2a5374c"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-cbc2a5374c</id>
+    <updated>2026-12-05T06:00:00Z</updated>
     <category term="workers" label="Workers"/>
-    <summary type="text">Employers must provide heat-stress training, cool drinking water, emergency cooling and heat-reducing clothing. — Sources: Ministry of Manpower Singapore, press release 'Enhancements to heat stress framework', 28 August 2026</summary>
+    <summary type="text">A CPWR study found construction made up 15.2% of heat deaths with an industry recorded. Rates were highest for men over 45, Black workers, laborers, roofers and welders. — Sources: Trueblood et al., American Journal of Industrial Medicine, published online 2 December 2026</summary>
+  </entry>
+  <entry>
+    <title>Australia has no legal stop-work temperature; union agreements let construction workers stop at 35 °C</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-1a01a1f34c"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-1a01a1f34c</id>
+    <updated>2026-12-05T06:00:00Z</updated>
+    <category term="workers" label="Workers"/>
+    <summary type="text">Union agreements set 35 °C or humidity above 75%, and 37.5 °C in Western Australia. SafeWork NSW urged heat plans on 2 December, listing shade, water, rest and cooling vests. — Sources: SafeWork NSW media release, 2 December 2026 · Yahoo News Australia, 4 December 2026 · SBS News, 5 December 2026</summary>
+  </entry>
+  <entry>
+    <title>Singapore's four heat-stress measures for outdoor work have been mandatory since 1 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-47bf679deb"/>
+    <id>tag:infinite2142.github.io,2026-12-05:heatwatch/i-47bf679deb</id>
+    <updated>2026-12-05T06:00:00Z</updated>
+    <category term="workers" label="Workers"/>
+    <summary type="text">Employers must provide heat-stress training, cool drinking water, emergency cooling and loose, breathable clothing. — Sources: Ministry of Manpower Singapore, FAQs on heat stress measures for outdoor work, updated 1 December 2026 · Ministry of Manpower Singapore, press release, 28 August 2026</summary>
   </entry>
 </feed>
