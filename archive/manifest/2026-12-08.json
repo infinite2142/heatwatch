@@ -1,0 +1,25 @@
+{
+ "algorithm": "sha256",
+ "date": "2026-12-08",
+ "files": {
+  "archive/forecast/2026-12-08/antwerp.json": "58bb2e600024faef582706eaea4cc6572777ae6b740415c7c2e5bc428330aa0e",
+  "archive/forecast/2026-12-08/athens.json": "87ad41dac203a7bd5c9a5a3611c6fba73fbb40c039aa25f15366a22040ce2fb2",
+  "archive/forecast/2026-12-08/bologna.json": "8a993109aa4893a6f0d79531a7859190c25ca45283bac0c6929fbd018252d525",
+  "archive/forecast/2026-12-08/brisbane.json": "ec4f34156c609bbdc39d7aa3a47f821759541cadd35feb248429908a68a3494c",
+  "archive/forecast/2026-12-08/delhi.json": "bb46dd244630772e595c2bd7907514228e4a7d35bcf37acbab49db6e7283c2e0",
+  "archive/forecast/2026-12-08/doha.json": "991d41e6746028c8395b514c934903a221e6874882c1be8ad2d55b1556717a77",
+  "archive/forecast/2026-12-08/dubai.json": "9d3e61faf05c7379f26a0a8e8bcc340ae04f8effdf721bc0a9a8a5d3e534bc29",
+  "archive/forecast/2026-12-08/foggia.json": "330d30a0b22c9283c40a2c9383e7241b4fb01bc245f46b9dca7ed3facdb66b10",
+  "archive/forecast/2026-12-08/fresno.json": "83ddd9c2af0611cf52d36353fe775c936e50f02eee9e7d31f6cc33480264092c",
+  "archive/forecast/2026-12-08/houston.json": "685fdf5c69e2bdcb64528dd2d6ae3ed957f5a5f28e4b376d2241931302336c5e",
+  "archive/forecast/2026-12-08/latina.json": "900b6329d49d3cde8f123c1d50565126234f832054713c91fe38403a65885228",
+  "archive/forecast/2026-12-08/london.json": "17ed05ff96b3ca9dfd483d3a785479f126abc8a2fd502cf2447ed238e3fbbcf0",
+  "archive/forecast/2026-12-08/milan.json": "ff8c4f07e0d7233b4287027f99ded2a225d6277b60bf47ee545fd3f62a90bb3a",
+  "archive/forecast/2026-12-08/palermo.json": "4aea926d7f5525ae90d2bc791eeff2ae35bbfed567045de8d6c7b21b3004404b",
+  "archive/forecast/2026-12-08/riyadh.json": "275787aa1c76723cc7761f657eac17e1229789c27414b69846569b9a03778970",
+  "archive/forecast/2026-12-08/seville.json": "077b0a1c42c57b340483c127ae6bfac6f7a6878ae541648b01a5f56294e9fa51",
+  "archive/forecast/2026-12-08/singapore.json": "496d3040d2acf7d25bd92e669e05b71a72ddeadfa825b1ad0def68c3ac44ea76",
+  "archive/forecast/2026-12-08/vienna.json": "fe5e20c7df275c11e3d8fdf0258af9e9f2d52ccdb57adbcfe678c804eba6c63d"
+ },
+ "issued_utc": "2026-12-08"
+}
