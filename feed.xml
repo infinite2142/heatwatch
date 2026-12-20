@@ -5,181 +5,197 @@
   <id>tag:infinite2142.github.io,2026:heatwatch</id>
   <link rel="self" type="application/atom+xml" href="https://infinite2142.github.io/heatwatch/feed.xml"/>
   <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/"/>
-  <updated>2026-12-19T06:00:00Z</updated>
+  <updated>2026-12-20T06:00:00Z</updated>
   <author><name>HeatWatch</name></author>
   <entry>
     <title>130 Australian weather stations reached 40 °C on 6 December and 125 on 13 December, with Birdsville peaking at 47.4 °C</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-0951f9b7d1"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-0951f9b7d1</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-0951f9b7d1</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">South Australia and Queensland's Channel Country carried the heat: Roxby Downs 46.4 °C and Marree 46.2 °C on 6 December, Birdsville 47.4 °C and Moomba 46.0 °C on 13 December. — Sources: Bureau of Meteorology daily weather observations, December 2026, all reporting stations, read 19 December 2026</summary>
   </entry>
   <entry>
     <title>A third Australian heatwave began on 19 December, with an Extreme warning for Western Australia's south coast</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-c5af34f306"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-c5af34f306</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-c5af34f306</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">Severe warnings cover Adelaide, most of Victoria and the New South Wales south coast. — Sources: Bureau of Meteorology heatwave warnings for Western Australia, South Australia, Victoria and New South Wales, issued 19 December 2026 · Bureau of Meteorology city forecasts, issued 19 December 2026</summary>
   </entry>
   <entry>
+    <title>South Africa forecasts heatwave conditions in Gauteng, Mpumalanga and Limpopo to 20 December and in North West and the Free State to at least 22 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-a49afb7f09"/>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-a49afb7f09</id>
+    <updated>2026-12-20T06:00:00Z</updated>
+    <category term="climate" label="Heat &amp; climate"/>
+    <summary type="text">The South African Weather Service expects extremely hot conditions over most of Limpopo, the far north of Gauteng and the Mpumalanga Lowveld. — Sources: The Citizen, 19 December 2026, citing the South African Weather Service forecast for 20 December</summary>
+  </entry>
+  <entry>
     <title>Roebourne in Western Australia reached 47.3 °C on 8 December as the Pilbara stayed above 44 °C</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-30405793ce"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-30405793ce</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-30405793ce</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">Marble Bar reached 46.6 °C on 8 December and stayed between 42 °C and 44 °C every day from 12 to 18 December. Perth Airport reached 41.8 °C on 7 December and 41.0 °C on 9 December. — Sources: Bureau of Meteorology daily weather observations, December 2026, read 19 December 2026</summary>
   </entry>
   <entry>
     <title>El Niño strengthened again in December, and NOAA expects a strong to very strong event through March 2027</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-4eeda216b0"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-4eeda216b0</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-4eeda216b0</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">The Bureau of Meteorology's weekly Niño3.4 index rose to +2.75 and then +2.79 for 7 to 13 December. — Sources: Bureau of Meteorology weekly relative Niño3.4 index, read 19 December 2026 · NOAA Climate Prediction Center ENSO diagnostic discussion, 10 December 2026 · Copernicus Climate Change Service, November 2026 climate bulletin</summary>
   </entry>
   <entry>
     <title>Copernicus confirms November 2026 as the first month above 2 °C over pre-industrial levels, at 2.05 °C</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-0b1ea89b5b"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-0b1ea89b5b</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-0b1ea89b5b</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">November beat the previous November record by 0.30 °C and was the largest monthly anomaly in the record. — Sources: Copernicus Climate Change Service, monthly climate bulletin for November 2026, published 10 December 2026 · ECMWF Climate Pulse ERA5 daily global series, read 19 December 2026</summary>
   </entry>
   <entry>
     <title>Japan's southern islands set December temperature records, including a 26.1 °C night at Ishigaki</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-6e634f58f4"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-6e634f58f4</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-6e634f58f4</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">Ishigaki's minimum of 26.1 °C on 7 December is the highest December minimum in records from 1896. — Sources: Japan Meteorological Agency daily record rankings, 10 to 18 December 2026</summary>
   </entry>
   <entry>
     <title>Brazil's top-level heat alert covered 144 municipalities in Bahia, Minas Gerais, Goiás, Piauí and Tocantins</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-ee6dec1a48"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-ee6dec1a48</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-ee6dec1a48</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">The red alert ran to 14 December, with temperatures up to 5 °C above normal and up to 41 °C in the northeast. — Sources: INMET heat alert, 9 December 2026, as reported by O Liberal · NC News, 9 December 2026, citing Port of Manaus readings</summary>
   </entry>
   <entry>
     <title>Peru issued a red warning for hot nights on its coast from 11 to 14 December</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-431856b44a"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-431856b44a</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-431856b44a</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">Senamhi forecast night minimums of 22 to 27 °C on the north coast and 20 to 26 °C on the central coast, with Lima's daytime highs at 32 to 33 °C. — Sources: Caretas, 11 December 2026, citing Senamhi · Andina, December 2026</summary>
   </entry>
   <entry>
     <title>South Africa issued heat advisories for the Western Cape and Northern Cape on 9 and 10 December</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-33ef2dd7a4"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-33ef2dd7a4</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-33ef2dd7a4</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">The South African Weather Service forecast more than 40 °C across large areas of the Western Cape interior and the south-western Northern Cape, with possible December station records, before cooling from 11 December. — Sources: SAnews, 9 December 2026, citing the South African Weather Service</summary>
   </entry>
   <entry>
     <title>England's drought continues into winter, with 449 drought incidents in 2026 and reservoirs 16 points below normal</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-e0289fb931"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-e0289fb931</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-e0289fb931</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">Reservoir stocks stood at 66.5% with nine exceptionally low. Hosepipe bans remain at nine water companies, and December rainfall to 10 December was 17% of average. — Sources: Environment Agency, Dry weather and drought in England, 4 to 10 December 2026, updated 18 December 2026</summary>
   </entry>
   <entry>
     <title>Lake Kariba fell to 25% usable storage, and the Zambezi authority has cut 2027 water for power</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-77a63680a6"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-77a63680a6</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-77a63680a6</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="climate" label="Heat &amp; climate"/>
     <summary type="text">The lake fell from 27% to 25.35% usable storage between 6 and 15 December. The 2027 allocation for hydropower was cut to 23 billion cubic metres from 36 because of El Niño. — Sources: Zambezi River Authority lake levels, read 19 December 2026 · allAfrica, 15 October 2026</summary>
   </entry>
   <entry>
+    <title>South Africa's weather service forecasts extremely high fire danger across the central interior and Limpopo on 20 December</title>
+    <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-9c5f5f7618"/>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-9c5f5f7618</id>
+    <updated>2026-12-20T06:00:00Z</updated>
+    <category term="fire" label="Fire"/>
+    <summary type="text">The danger rating covers most of the central interior and Limpopo except the central and eastern parts, alongside the heatwave over Gauteng, Mpumalanga and the north. — Sources: The Citizen, 19 December 2026, citing the South African Weather Service forecast for 20 December</summary>
+  </entry>
+  <entry>
     <title>New South Wales had 41 fires under control on 19 December, the largest at St Helens Park near Sydney at 917 hectares</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-848d36b8a4"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-848d36b8a4</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-848d36b8a4</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="fire" label="Fire"/>
     <summary type="text">All fires were under control or being controlled. Upper Mongogarie reached 550 hectares and Ballimore 420 hectares. Fire danger was High at most, with no total fire ban for 19 or 20 December. — Sources: NSW Rural Fire Service major incidents and fire danger feeds, read 19 December 2026</summary>
   </entry>
   <entry>
     <title>The Flinders Island fire in Tasmania reached about 18,200 hectares and damaged or destroyed 27 structures</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-815eef4b2d"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-815eef4b2d</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-815eef4b2d</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="fire" label="Fire"/>
     <summary type="text">The fire has burned since 19 November across a perimeter of about 199 kilometres. Tasmania suspended permits for heavy-fuel burns statewide on 14 December. — Sources: Insurance Business Australia, 8 December 2026 · Nature World News, 14 December 2026</summary>
   </entry>
   <entry>
     <title>Brazil's reference satellite counted 12,439 fires from 1 to 18 December, half of them in the Amazon</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-da00927775"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-da00927775</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-da00927775</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="fire" label="Fire"/>
     <summary type="text">Pará and Maranhão account for most detections. The Amazon had 21,638 fires in November, its worst November since 2004, and Brazil's count for 2026 to 9 December is up 9%. — Sources: INPE daily fire files, read 19 December 2026 · Brasil de Fato, 11 December 2026, citing INPE</summary>
   </entry>
   <entry>
     <title>South Australia recorded 118 heat-related hospital presentations since November, against 65 a year earlier</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-edcac6d5dc"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-edcac6d5dc</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-edcac6d5dc</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="health" label="Health"/>
     <summary type="text">The state government counts presentations such as heat stroke from 1 November, a rise of more than 80%. — Sources: ABC News, 16 December 2026, quoting South Australia's acting chief public health officer</summary>
   </entry>
   <entry>
     <title>US study: heat combined with wildfire smoke added thousands of deaths a year beyond either alone</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-295c8fa04b"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-295c8fa04b</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-295c8fa04b</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="health" label="Health"/>
     <summary type="text">Across 34.6 million US deaths from 2008 to 2020, hot days with fire smoke added about 4,200 deaths a year on fine-particle days and about 6,700 on ozone days, over the effect of heat or smoke separately. — Sources: Chu et al., Annals of Internal Medicine, 8 December 2026</summary>
   </entry>
   <entry>
     <title>England and Wales recorded an estimated 5,827 heat-related excess deaths between May and September 2026</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-8670c9cdaf"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-8670c9cdaf</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-8670c9cdaf</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="health" label="Health"/>
     <summary type="text">Five heatwave periods account for 91% of the estimate; 18 to 28 June alone caused 1,808. Adults aged 75 and over make up 76%, and the West Midlands had the highest rate. — Sources: Chen, Masselot, Konstantinoudis and Gasparrini, Environmental Epidemiology, published online 30 November 2026 · UK Health Security Agency, 24 November 2026</summary>
   </entry>
   <entry>
     <title>The EU Quality Jobs Act proposal makes heat-risk assessment binding and lists shade, rotation and hydration breaks as examples</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-f843daee42"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-f843daee42</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-f843daee42</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="workers" label="Workers"/>
     <summary type="text">Employers must assess extreme-temperature risk and take the measures needed. — Sources: European Commission, proposal COM(2026) 1190 final, 15 December 2026, Articles 10, 13 and 15 · European Commission questions and answers QANDA/26/2808, 15 December 2026 · ETUC statement, 15 December 2026</summary>
   </entry>
   <entry>
     <title>Australian unions issued revised heat guidelines, citing about 60,000 work heat illnesses a year against 3,000 reported</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-85c52a0d59"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-85c52a0d59</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-85c52a0d59</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="workers" label="Workers"/>
     <summary type="text">The ACTU guidelines of 16 December tell employers to monitor heat and humidity and to plan when work stops. No Australian jurisdiction sets a legal stop-work temperature. — Sources: ACTU media release, 16 December 2026 · ABC News, 18 December 2026</summary>
   </entry>
   <entry>
     <title>Arizona began writing a statewide workplace heat standard on 10 December</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-f1051a1cbb"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-f1051a1cbb</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-f1051a1cbb</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="workers" label="Workers"/>
     <summary type="text">The Industrial Commission of Arizona voted unanimously to start rulemaking, with staff to produce a draft within 30 days. The draft is reported to cover indoor and outdoor work. — Sources: Arizona Chapter of the National Safety Council, 13 December 2026 · KJZZ, 11 December 2026</summary>
   </entry>
   <entry>
     <title>OSHA's supplemental heat proposal, listed for December 2026, had not been published or sent for White House review by 18 December</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-be11573908"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-be11573908</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-be11573908</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="workers" label="Workers"/>
     <summary type="text">The Federal Register carries no OSHA heat document this month, and no OSHA rule is under review at the Office of Information and Regulatory Affairs. — Sources: Federal Register, OSHA documents 1 to 18 December 2026 · Office of Information and Regulatory Affairs, rules under review, 18 December 2026</summary>
   </entry>
   <entry>
     <title>A study of 200 brick moulders in West Bengal, India, found dehydration doubled across a working shift</title>
     <link rel="alternate" type="text/html" href="https://infinite2142.github.io/heatwatch/#i-52559582ff"/>
-    <id>tag:infinite2142.github.io,2026-12-19:heatwatch/i-52559582ff</id>
-    <updated>2026-12-19T06:00:00Z</updated>
+    <id>tag:infinite2142.github.io,2026-12-20:heatwatch/i-52559582ff</id>
+    <updated>2026-12-20T06:00:00Z</updated>
     <category term="workers" label="Workers"/>
     <summary type="text">Dehydration rose from 20.5% of workers before the shift to 41.5% after, and heat exposure measured as WBGT tracked physiological strain. — Sources: Nath and Sahu, Journal of Occupational and Environmental Hygiene, 15 December 2026</summary>
   </entry>
